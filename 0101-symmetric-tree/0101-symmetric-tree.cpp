@@ -12,51 +12,29 @@
 class Solution {
 public:
     bool isSymmetric(TreeNode* root) {
-        vector<int> l = preorderTraversalleft(root->left);
-        vector<int> r = preorderTraversalright(root->right);
-        
-        if(size(l)!=size(r)){
+        if(root == NULL){
+            return true;
+        }
+
+        return check(root->left, root->right);
+    }
+
+    bool check(TreeNode* l, TreeNode* r) {
+
+        if(l == NULL && r == NULL){
+            return true;
+        }
+
+        if(l == NULL || r == NULL){
             return false;
         }
-        else{
-            for(int i=0;i<size(l);i++){
-                if(l[i]!=r[i]){
-                    return false;
-                }
-            }
+
+        if(l->val != r->val){
+            return false;
         }
-        return true;
+
+        return check(l->left, r->right) &&
+               check(l->right, r->left);
     }
-    vector<int> preorderTraversalleft(TreeNode *root){
-        if(root==NULL){
-            return {INT_MIN};
-        }
-        vector<int> tree;
-        tree.push_back(root->val);
-        vector<int> l = preorderTraversalleft(root->left);
-        vector<int> r = preorderTraversalright(root->right);
-        for(auto x : l){
-            tree.push_back(x);
-        }
-        for(auto x : r){
-            tree.push_back(x);
-        }
-        return tree;
-    }
-    vector<int> preorderTraversalright(TreeNode *root){
-        if(root==NULL){
-            return {INT_MIN};
-        }
-        vector<int> tree;       
-        vector<int> r = preorderTraversalright(root->right);
-        vector<int> l = preorderTraversalleft(root->left);
-        tree.push_back(root->val);
-        for(auto x : r){
-            tree.push_back(x);
-        }
-        for(auto x : l){
-            tree.push_back(x);
-        }
-        return tree;
-    }
+
 };
