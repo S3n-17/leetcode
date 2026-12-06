@@ -291,6 +291,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/S3n-17/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -302,6 +303,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/S3n-17/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -313,6 +315,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/S3n-17/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -320,6 +323,7 @@
 | [0101-symmetric-tree](https://github.com/S3n-17/leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -329,4 +333,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 <!---LeetCode Topics End-->
