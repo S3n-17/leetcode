@@ -10,6 +10,7 @@ public:
                 int p=nums[e]+nums[i-2]+nums[i-1];
                 if(p>max){
                     max=p;
+                    break;
                 }
                 e++;
             }
