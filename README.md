@@ -298,6 +298,7 @@
 | [0100-same-tree](https://github.com/S3n-17/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/S3n-17/leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0113-path-sum-ii](https://github.com/S3n-17/leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/S3n-17/leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/S3n-17/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
@@ -311,6 +312,7 @@
 | [0100-same-tree](https://github.com/S3n-17/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/S3n-17/leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0113-path-sum-ii](https://github.com/S3n-17/leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/S3n-17/leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/S3n-17/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
@@ -324,6 +326,7 @@
 | [0100-same-tree](https://github.com/S3n-17/leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/S3n-17/leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0113-path-sum-ii](https://github.com/S3n-17/leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/S3n-17/leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/S3n-17/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
@@ -346,6 +349,7 @@
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0113-path-sum-ii](https://github.com/S3n-17/leetcode/tree/main/0113-path-sum-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
