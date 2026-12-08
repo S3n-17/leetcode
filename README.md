@@ -248,6 +248,7 @@
 | [0136-single-number](https://github.com/S3n-17/leetcode/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/S3n-17/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0389-find-the-difference](https://github.com/S3n-17/leetcode/tree/main/0389-find-the-difference/) | Easy |
+| [0868-binary-gap](https://github.com/S3n-17/leetcode/tree/main/0868-binary-gap/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
