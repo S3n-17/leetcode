@@ -112,6 +112,7 @@
 | [0014-longest-common-prefix](https://github.com/S3n-17/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0049-group-anagrams](https://github.com/S3n-17/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/S3n-17/leetcode/tree/main/0058-length-of-last-word/) | Easy |
+| [0067-add-binary](https://github.com/S3n-17/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0179-largest-number](https://github.com/S3n-17/leetcode/tree/main/0179-largest-number/) | Medium |
 | [0242-valid-anagram](https://github.com/S3n-17/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
@@ -174,6 +175,7 @@
 | [0009-palindrome-number](https://github.com/S3n-17/leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0050-powx-n](https://github.com/S3n-17/leetcode/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/S3n-17/leetcode/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/S3n-17/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0202-happy-number](https://github.com/S3n-17/leetcode/tree/main/0202-happy-number/) | Easy |
 | [0258-add-digits](https://github.com/S3n-17/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/S3n-17/leetcode/tree/main/0268-missing-number/) | Easy |
@@ -240,6 +242,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/S3n-17/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0258-add-digits](https://github.com/S3n-17/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/S3n-17/leetcode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/S3n-17/leetcode/tree/main/0867-transpose-matrix/) | Easy |
@@ -275,6 +278,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/S3n-17/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0136-single-number](https://github.com/S3n-17/leetcode/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/S3n-17/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0389-find-the-difference](https://github.com/S3n-17/leetcode/tree/main/0389-find-the-difference/) | Easy |
