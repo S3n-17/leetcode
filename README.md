@@ -48,6 +48,7 @@
 | [1046-last-stone-weight](https://github.com/S3n-17/leetcode/tree/main/1046-last-stone-weight/) | Easy |
 | [1051-height-checker](https://github.com/S3n-17/leetcode/tree/main/1051-height-checker/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/S3n-17/leetcode/tree/main/1200-minimum-absolute-difference/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/S3n-17/leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/S3n-17/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/S3n-17/leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1470-shuffle-the-array](https://github.com/S3n-17/leetcode/tree/main/1470-shuffle-the-array/) | Easy |
@@ -81,6 +82,7 @@
 | [0500-keyboard-row](https://github.com/S3n-17/leetcode/tree/main/0500-keyboard-row/) | Easy |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/S3n-17/leetcode/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/S3n-17/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1207-unique-number-of-occurrences](https://github.com/S3n-17/leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
