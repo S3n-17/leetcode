@@ -49,6 +49,7 @@
 | [1051-height-checker](https://github.com/S3n-17/leetcode/tree/main/1051-height-checker/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/S3n-17/leetcode/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/S3n-17/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/S3n-17/leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1470-shuffle-the-array](https://github.com/S3n-17/leetcode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/S3n-17/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
