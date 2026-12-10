@@ -42,6 +42,7 @@
 | [0704-binary-search](https://github.com/S3n-17/leetcode/tree/main/0704-binary-search/) | Easy |
 | [0724-find-pivot-index](https://github.com/S3n-17/leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0867-transpose-matrix](https://github.com/S3n-17/leetcode/tree/main/0867-transpose-matrix/) | Easy |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/S3n-17/leetcode/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/S3n-17/leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/S3n-17/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1046-last-stone-weight](https://github.com/S3n-17/leetcode/tree/main/1046-last-stone-weight/) | Easy |
@@ -77,6 +78,7 @@
 | [0389-find-the-difference](https://github.com/S3n-17/leetcode/tree/main/0389-find-the-difference/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/S3n-17/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0500-keyboard-row](https://github.com/S3n-17/leetcode/tree/main/0500-keyboard-row/) | Easy |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/S3n-17/leetcode/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -322,6 +324,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0164-maximum-gap](https://github.com/S3n-17/leetcode/tree/main/0164-maximum-gap/) | Medium |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/S3n-17/leetcode/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
