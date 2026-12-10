@@ -192,6 +192,7 @@
 | [0507-perfect-number](https://github.com/S3n-17/leetcode/tree/main/0507-perfect-number/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/S3n-17/leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1103-distribute-candies-to-people](https://github.com/S3n-17/leetcode/tree/main/1103-distribute-candies-to-people/) | Easy |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/S3n-17/leetcode/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1323-maximum-69-number](https://github.com/S3n-17/leetcode/tree/main/1323-maximum-69-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/S3n-17/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
