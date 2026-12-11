@@ -191,6 +191,7 @@
 | [0067-add-binary](https://github.com/S3n-17/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0202-happy-number](https://github.com/S3n-17/leetcode/tree/main/0202-happy-number/) | Easy |
 | [0258-add-digits](https://github.com/S3n-17/leetcode/tree/main/0258-add-digits/) | Easy |
+| [0263-ugly-number](https://github.com/S3n-17/leetcode/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/S3n-17/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0507-perfect-number](https://github.com/S3n-17/leetcode/tree/main/0507-perfect-number/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/S3n-17/leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
