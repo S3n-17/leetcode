@@ -412,6 +412,7 @@
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/S3n-17/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -426,6 +427,7 @@
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/S3n-17/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -440,6 +442,7 @@
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/S3n-17/leetcode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
