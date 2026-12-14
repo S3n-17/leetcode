@@ -61,6 +61,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/S3n-17/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1929-concatenation-of-array](https://github.com/S3n-17/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2256-minimum-average-difference](https://github.com/S3n-17/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
@@ -154,6 +155,7 @@
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/S3n-17/leetcode/tree/main/1374-generate-a-string-with-characters-that-have-odd-counts/) | Easy |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/S3n-17/leetcode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/S3n-17/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/S3n-17/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/S3n-17/leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/S3n-17/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -296,6 +298,7 @@
 | [1103-distribute-candies-to-people](https://github.com/S3n-17/leetcode/tree/main/1103-distribute-candies-to-people/) | Easy |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/S3n-17/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1929-concatenation-of-array](https://github.com/S3n-17/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/S3n-17/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/S3n-17/leetcode/tree/main/3360-stone-removal-game/) | Easy |
