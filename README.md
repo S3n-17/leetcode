@@ -154,6 +154,7 @@
 | [1189-maximum-number-of-balloons](https://github.com/S3n-17/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/S3n-17/leetcode/tree/main/1374-generate-a-string-with-characters-that-have-odd-counts/) | Easy |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/S3n-17/leetcode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
+| [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
 | [1678-goal-parser-interpretation](https://github.com/S3n-17/leetcode/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/S3n-17/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -227,6 +228,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/S3n-17/leetcode/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1323-maximum-69-number](https://github.com/S3n-17/leetcode/tree/main/1323-maximum-69-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/S3n-17/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3360-stone-removal-game](https://github.com/S3n-17/leetcode/tree/main/3360-stone-removal-game/) | Easy |
@@ -391,6 +393,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/S3n-17/leetcode/tree/main/0258-add-digits/) | Easy |
+| [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -512,4 +515,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/S3n-17/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
 <!---LeetCode Topics End-->
