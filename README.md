@@ -65,6 +65,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/S3n-17/leetcode/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1929-concatenation-of-array](https://github.com/S3n-17/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/S3n-17/leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2256-minimum-average-difference](https://github.com/S3n-17/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/S3n-17/leetcode/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
@@ -169,6 +170,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/S3n-17/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/S3n-17/leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/S3n-17/leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/S3n-17/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2315-count-asterisks](https://github.com/S3n-17/leetcode/tree/main/2315-count-asterisks/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/S3n-17/leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -516,6 +518,7 @@
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/S3n-17/leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/S3n-17/leetcode/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
