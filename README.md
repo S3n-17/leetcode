@@ -176,6 +176,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/S3n-17/leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/S3n-17/leetcode/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/S3n-17/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/S3n-17/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -249,6 +250,7 @@
 | [3360-stone-removal-game](https://github.com/S3n-17/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3516-find-closest-person](https://github.com/S3n-17/leetcode/tree/main/3516-find-closest-person/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3894-traffic-signal-color](https://github.com/S3n-17/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/S3n-17/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
 | [3945-digit-frequency-score](https://github.com/S3n-17/leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Dynamic Programming
@@ -324,6 +326,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/S3n-17/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/S3n-17/leetcode/tree/main/3360-stone-removal-game/) | Easy |
+| [3894-traffic-signal-color](https://github.com/S3n-17/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
