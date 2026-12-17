@@ -128,6 +128,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/S3n-17/leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0392-is-subsequence](https://github.com/S3n-17/leetcode/tree/main/0392-is-subsequence/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/S3n-17/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/S3n-17/leetcode/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/S3n-17/leetcode/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/S3n-17/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
@@ -164,6 +165,7 @@
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/S3n-17/leetcode/tree/main/1374-generate-a-string-with-characters-that-have-odd-counts/) | Easy |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/S3n-17/leetcode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/S3n-17/leetcode/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/S3n-17/leetcode/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/S3n-17/leetcode/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/S3n-17/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -522,6 +524,7 @@
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/S3n-17/leetcode/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/S3n-17/leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/S3n-17/leetcode/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 ## Hash Function
