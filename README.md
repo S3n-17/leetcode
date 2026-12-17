@@ -45,6 +45,7 @@
 | [0704-binary-search](https://github.com/S3n-17/leetcode/tree/main/0704-binary-search/) | Easy |
 | [0724-find-pivot-index](https://github.com/S3n-17/leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0867-transpose-matrix](https://github.com/S3n-17/leetcode/tree/main/0867-transpose-matrix/) | Easy |
+| [0877-stone-game](https://github.com/S3n-17/leetcode/tree/main/0877-stone-game/) | Medium |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/S3n-17/leetcode/tree/main/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/S3n-17/leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/S3n-17/leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -234,6 +235,7 @@
 | [0263-ugly-number](https://github.com/S3n-17/leetcode/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/S3n-17/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0507-perfect-number](https://github.com/S3n-17/leetcode/tree/main/0507-perfect-number/) | Easy |
+| [0877-stone-game](https://github.com/S3n-17/leetcode/tree/main/0877-stone-game/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/S3n-17/leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1103-distribute-candies-to-people](https://github.com/S3n-17/leetcode/tree/main/1103-distribute-candies-to-people/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/S3n-17/leetcode/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
@@ -253,6 +255,7 @@
 | [0055-jump-game](https://github.com/S3n-17/leetcode/tree/main/0055-jump-game/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/S3n-17/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0392-is-subsequence](https://github.com/S3n-17/leetcode/tree/main/0392-is-subsequence/) | Easy |
+| [0877-stone-game](https://github.com/S3n-17/leetcode/tree/main/0877-stone-game/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/S3n-17/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 ## Linked List
@@ -542,4 +545,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/S3n-17/leetcode/tree/main/0877-stone-game/) | Medium |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/S3n-17/leetcode/tree/main/0877-stone-game/) | Medium |
+## Zero-Sum Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0877-stone-game](https://github.com/S3n-17/leetcode/tree/main/0877-stone-game/) | Medium |
 <!---LeetCode Topics End-->
