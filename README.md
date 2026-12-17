@@ -71,6 +71,7 @@
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/S3n-17/leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/S3n-17/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3683-earliest-time-to-finish-one-task](https://github.com/S3n-17/leetcode/tree/main/3683-earliest-time-to-finish-one-task/) | Easy |
 | [3731-find-missing-elements](https://github.com/S3n-17/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3895-count-digit-appearances](https://github.com/S3n-17/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
