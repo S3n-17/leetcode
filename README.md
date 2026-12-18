@@ -63,6 +63,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/S3n-17/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1672-richest-customer-wealth](https://github.com/S3n-17/leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/S3n-17/leetcode/tree/main/1773-count-items-matching-a-rule/) | Easy |
+| [1827-minimum-operations-to-make-the-array-increasing](https://github.com/S3n-17/leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [1929-concatenation-of-array](https://github.com/S3n-17/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/S3n-17/leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
@@ -140,6 +141,7 @@
 | [0605-can-place-flowers](https://github.com/S3n-17/leetcode/tree/main/0605-can-place-flowers/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/S3n-17/leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1323-maximum-69-number](https://github.com/S3n-17/leetcode/tree/main/1323-maximum-69-number/) | Easy |
+| [1827-minimum-operations-to-make-the-array-increasing](https://github.com/S3n-17/leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/S3n-17/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
