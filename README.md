@@ -59,6 +59,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/S3n-17/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/S3n-17/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/S3n-17/leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/S3n-17/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1470-shuffle-the-array](https://github.com/S3n-17/leetcode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -333,6 +334,7 @@
 | [0566-reshape-the-matrix](https://github.com/S3n-17/leetcode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/S3n-17/leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1103-distribute-candies-to-people](https://github.com/S3n-17/leetcode/tree/main/1103-distribute-candies-to-people/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/S3n-17/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/S3n-17/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1929-concatenation-of-array](https://github.com/S3n-17/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -439,6 +441,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/S3n-17/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0155-min-stack](https://github.com/S3n-17/leetcode/tree/main/0155-min-stack/) | Medium |
 | [0496-next-greater-element-i](https://github.com/S3n-17/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/S3n-17/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/S3n-17/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3174-clear-digits](https://github.com/S3n-17/leetcode/tree/main/3174-clear-digits/) | Easy |
 ## Tree
