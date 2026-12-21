@@ -188,6 +188,7 @@
 | [3174-clear-digits](https://github.com/S3n-17/leetcode/tree/main/3174-clear-digits/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/S3n-17/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3894-traffic-signal-color](https://github.com/S3n-17/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
+| [4106-find-mismatched-segments-between-two-strings](https://github.com/S3n-17/leetcode/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
