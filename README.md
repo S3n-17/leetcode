@@ -144,6 +144,7 @@
 | [0011-container-with-most-water](https://github.com/S3n-17/leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0055-jump-game](https://github.com/S3n-17/leetcode/tree/main/0055-jump-game/) | Medium |
 | [0179-largest-number](https://github.com/S3n-17/leetcode/tree/main/0179-largest-number/) | Medium |
+| [0397-integer-replacement](https://github.com/S3n-17/leetcode/tree/main/0397-integer-replacement/) | Medium |
 | [0605-can-place-flowers](https://github.com/S3n-17/leetcode/tree/main/0605-can-place-flowers/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/S3n-17/leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1323-maximum-69-number](https://github.com/S3n-17/leetcode/tree/main/1323-maximum-69-number/) | Easy |
@@ -273,6 +274,7 @@
 | [0055-jump-game](https://github.com/S3n-17/leetcode/tree/main/0055-jump-game/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/S3n-17/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0392-is-subsequence](https://github.com/S3n-17/leetcode/tree/main/0392-is-subsequence/) | Easy |
+| [0397-integer-replacement](https://github.com/S3n-17/leetcode/tree/main/0397-integer-replacement/) | Medium |
 | [0877-stone-game](https://github.com/S3n-17/leetcode/tree/main/0877-stone-game/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/S3n-17/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
@@ -377,6 +379,7 @@
 | [0136-single-number](https://github.com/S3n-17/leetcode/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/S3n-17/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0389-find-the-difference](https://github.com/S3n-17/leetcode/tree/main/0389-find-the-difference/) | Easy |
+| [0397-integer-replacement](https://github.com/S3n-17/leetcode/tree/main/0397-integer-replacement/) | Medium |
 | [0645-set-mismatch](https://github.com/S3n-17/leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0868-binary-gap](https://github.com/S3n-17/leetcode/tree/main/0868-binary-gap/) | Easy |
 ## Design
@@ -587,4 +590,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0877-stone-game](https://github.com/S3n-17/leetcode/tree/main/0877-stone-game/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0397-integer-replacement](https://github.com/S3n-17/leetcode/tree/main/0397-integer-replacement/) | Medium |
 <!---LeetCode Topics End-->
