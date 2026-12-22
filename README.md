@@ -116,6 +116,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/S3n-17/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3945-digit-frequency-score](https://github.com/S3n-17/leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Two Pointers
@@ -152,6 +153,7 @@
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/S3n-17/leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/S3n-17/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -188,6 +190,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/S3n-17/leetcode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/S3n-17/leetcode/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 | [3174-clear-digits](https://github.com/S3n-17/leetcode/tree/main/3174-clear-digits/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/S3n-17/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3894-traffic-signal-color](https://github.com/S3n-17/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/S3n-17/leetcode/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
@@ -239,6 +242,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/S3n-17/leetcode/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/S3n-17/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Math
@@ -371,6 +375,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/S3n-17/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/S3n-17/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/S3n-17/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
