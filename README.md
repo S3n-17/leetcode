@@ -35,6 +35,7 @@
 | [0347-top-k-frequent-elements](https://github.com/S3n-17/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/S3n-17/leetcode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/S3n-17/leetcode/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0396-rotate-function](https://github.com/S3n-17/leetcode/tree/main/0396-rotate-function/) | Medium |
 | [0414-third-maximum-number](https://github.com/S3n-17/leetcode/tree/main/0414-third-maximum-number/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/S3n-17/leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/S3n-17/leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
@@ -252,6 +253,7 @@
 | [0258-add-digits](https://github.com/S3n-17/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/S3n-17/leetcode/tree/main/0263-ugly-number/) | Easy |
 | [0268-missing-number](https://github.com/S3n-17/leetcode/tree/main/0268-missing-number/) | Easy |
+| [0396-rotate-function](https://github.com/S3n-17/leetcode/tree/main/0396-rotate-function/) | Medium |
 | [0507-perfect-number](https://github.com/S3n-17/leetcode/tree/main/0507-perfect-number/) | Easy |
 | [0877-stone-game](https://github.com/S3n-17/leetcode/tree/main/0877-stone-game/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/S3n-17/leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
@@ -274,6 +276,7 @@
 | [0055-jump-game](https://github.com/S3n-17/leetcode/tree/main/0055-jump-game/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/S3n-17/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0392-is-subsequence](https://github.com/S3n-17/leetcode/tree/main/0392-is-subsequence/) | Easy |
+| [0396-rotate-function](https://github.com/S3n-17/leetcode/tree/main/0396-rotate-function/) | Medium |
 | [0397-integer-replacement](https://github.com/S3n-17/leetcode/tree/main/0397-integer-replacement/) | Medium |
 | [0877-stone-game](https://github.com/S3n-17/leetcode/tree/main/0877-stone-game/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
