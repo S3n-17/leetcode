@@ -264,6 +264,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/S3n-17/leetcode/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1103-distribute-candies-to-people](https://github.com/S3n-17/leetcode/tree/main/1103-distribute-candies-to-people/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/S3n-17/leetcode/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/S3n-17/leetcode/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1323-maximum-69-number](https://github.com/S3n-17/leetcode/tree/main/1323-maximum-69-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/S3n-17/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
@@ -302,6 +303,7 @@
 | [0141-linked-list-cycle](https://github.com/S3n-17/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0148-sort-list](https://github.com/S3n-17/leetcode/tree/main/0148-sort-list/) | Medium |
 | [0206-reverse-linked-list](https://github.com/S3n-17/leetcode/tree/main/0206-reverse-linked-list/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/S3n-17/leetcode/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1669-merge-in-between-linked-lists](https://github.com/S3n-17/leetcode/tree/main/1669-merge-in-between-linked-lists/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
