@@ -269,6 +269,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/S3n-17/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2169-count-operations-to-obtain-zero](https://github.com/S3n-17/leetcode/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/S3n-17/leetcode/tree/main/2843-count-symmetric-integers/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3360-stone-removal-game](https://github.com/S3n-17/leetcode/tree/main/3360-stone-removal-game/) | Easy |
@@ -352,6 +353,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/S3n-17/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1929-concatenation-of-array](https://github.com/S3n-17/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2169-count-operations-to-obtain-zero](https://github.com/S3n-17/leetcode/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/S3n-17/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3174-clear-digits](https://github.com/S3n-17/leetcode/tree/main/3174-clear-digits/) | Easy |
