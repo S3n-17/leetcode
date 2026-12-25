@@ -275,6 +275,7 @@
 | [1925-count-square-sum-triples](https://github.com/S3n-17/leetcode/tree/main/1925-count-square-sum-triples/) | Easy |
 | [2169-count-operations-to-obtain-zero](https://github.com/S3n-17/leetcode/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/S3n-17/leetcode/tree/main/2843-count-symmetric-integers/) | Easy |
+| [3270-find-the-key-of-the-numbers](https://github.com/S3n-17/leetcode/tree/main/3270-find-the-key-of-the-numbers/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3360-stone-removal-game](https://github.com/S3n-17/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3516-find-closest-person](https://github.com/S3n-17/leetcode/tree/main/3516-find-closest-person/) | Easy |
