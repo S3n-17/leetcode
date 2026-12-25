@@ -66,6 +66,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/S3n-17/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1672-richest-customer-wealth](https://github.com/S3n-17/leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1732-find-the-highest-altitude](https://github.com/S3n-17/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/S3n-17/leetcode/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/S3n-17/leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [1929-concatenation-of-array](https://github.com/S3n-17/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
@@ -329,6 +330,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/S3n-17/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/S3n-17/leetcode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1732-find-the-highest-altitude](https://github.com/S3n-17/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2256-minimum-average-difference](https://github.com/S3n-17/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/S3n-17/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Heap (Priority Queue)
