@@ -182,6 +182,7 @@
 | [0500-keyboard-row](https://github.com/S3n-17/leetcode/tree/main/0500-keyboard-row/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/S3n-17/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/S3n-17/leetcode/tree/main/1374-generate-a-string-with-characters-that-have-odd-counts/) | Easy |
+| [1419-minimum-number-of-frogs-croaking](https://github.com/S3n-17/leetcode/tree/main/1419-minimum-number-of-frogs-croaking/) | Medium |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/S3n-17/leetcode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/S3n-17/leetcode/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
@@ -395,6 +396,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/S3n-17/leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/S3n-17/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/S3n-17/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1419-minimum-number-of-frogs-croaking](https://github.com/S3n-17/leetcode/tree/main/1419-minimum-number-of-frogs-croaking/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/S3n-17/leetcode/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [3223-minimum-length-of-string-after-operations](https://github.com/S3n-17/leetcode/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
