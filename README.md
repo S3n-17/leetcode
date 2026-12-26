@@ -495,6 +495,7 @@
 | [0226-invert-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/S3n-17/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0501-find-mode-in-binary-search-tree](https://github.com/S3n-17/leetcode/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/S3n-17/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
@@ -512,6 +513,7 @@
 | [0226-invert-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/S3n-17/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0501-find-mode-in-binary-search-tree](https://github.com/S3n-17/leetcode/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/S3n-17/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
@@ -529,6 +531,7 @@
 | [0226-invert-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/S3n-17/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/S3n-17/leetcode/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0501-find-mode-in-binary-search-tree](https://github.com/S3n-17/leetcode/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/S3n-17/leetcode/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/S3n-17/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
@@ -559,6 +562,7 @@
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0501-find-mode-in-binary-search-tree](https://github.com/S3n-17/leetcode/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/S3n-17/leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/S3n-17/leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 ## Tournament Sort
