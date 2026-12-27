@@ -1,0 +1,16 @@
+class Solution {
+public:
+    string removeStars(string s) {
+        int sz = size(s);
+
+        for(int i=0; i<sz; i++){
+            if(s[i] == '*'){
+                s.erase(i-1, 2);
+                i -= 2;
+                sz -= 2;
+            }
+        }
+
+        return s;
+    }
+};
