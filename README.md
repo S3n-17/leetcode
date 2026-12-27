@@ -65,6 +65,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1470-shuffle-the-array](https://github.com/S3n-17/leetcode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1598-crawler-log-folder](https://github.com/S3n-17/leetcode/tree/main/1598-crawler-log-folder/) | Easy |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/S3n-17/leetcode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1672-richest-customer-wealth](https://github.com/S3n-17/leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/S3n-17/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
@@ -189,6 +190,7 @@
 | [1422-maximum-score-after-splitting-a-string](https://github.com/S3n-17/leetcode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/S3n-17/leetcode/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
+| [1598-crawler-log-folder](https://github.com/S3n-17/leetcode/tree/main/1598-crawler-log-folder/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/S3n-17/leetcode/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/S3n-17/leetcode/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/S3n-17/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -486,6 +488,7 @@
 | [0496-next-greater-element-i](https://github.com/S3n-17/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0844-backspace-string-compare](https://github.com/S3n-17/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/S3n-17/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [1598-crawler-log-folder](https://github.com/S3n-17/leetcode/tree/main/1598-crawler-log-folder/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/S3n-17/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/S3n-17/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3174-clear-digits](https://github.com/S3n-17/leetcode/tree/main/3174-clear-digits/) | Easy |
