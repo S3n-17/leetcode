@@ -73,6 +73,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/S3n-17/leetcode/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/S3n-17/leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [1929-concatenation-of-array](https://github.com/S3n-17/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [1991-find-the-middle-index-in-array](https://github.com/S3n-17/leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/S3n-17/leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2185-counting-words-with-a-given-prefix](https://github.com/S3n-17/leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
@@ -351,6 +352,7 @@
 | [1422-maximum-score-after-splitting-a-string](https://github.com/S3n-17/leetcode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/S3n-17/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1991-find-the-middle-index-in-array](https://github.com/S3n-17/leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2256-minimum-average-difference](https://github.com/S3n-17/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/S3n-17/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Heap (Priority Queue)
