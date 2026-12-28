@@ -92,6 +92,7 @@
 | [3731-find-missing-elements](https://github.com/S3n-17/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3895-count-digit-appearances](https://github.com/S3n-17/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/S3n-17/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -359,6 +360,7 @@
 | [2256-minimum-average-difference](https://github.com/S3n-17/leetcode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2270-number-of-ways-to-split-array](https://github.com/S3n-17/leetcode/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/S3n-17/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/S3n-17/leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
