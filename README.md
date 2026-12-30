@@ -88,6 +88,7 @@
 | [2788-split-strings-by-separator](https://github.com/S3n-17/leetcode/tree/main/2788-split-strings-by-separator/) | Easy |
 | [2960-count-tested-devices-after-test-operations](https://github.com/S3n-17/leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/S3n-17/leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/S3n-17/leetcode/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3248-snake-in-matrix](https://github.com/S3n-17/leetcode/tree/main/3248-snake-in-matrix/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/S3n-17/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -130,6 +131,7 @@
 | [2215-find-the-difference-of-two-arrays](https://github.com/S3n-17/leetcode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/S3n-17/leetcode/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3223-minimum-length-of-string-after-operations](https://github.com/S3n-17/leetcode/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
