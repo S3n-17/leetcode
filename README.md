@@ -87,6 +87,7 @@
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2788-split-strings-by-separator](https://github.com/S3n-17/leetcode/tree/main/2788-split-strings-by-separator/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/S3n-17/leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
+| [3248-snake-in-matrix](https://github.com/S3n-17/leetcode/tree/main/3248-snake-in-matrix/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/S3n-17/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3683-earliest-time-to-finish-one-task](https://github.com/S3n-17/leetcode/tree/main/3683-earliest-time-to-finish-one-task/) | Easy |
@@ -216,6 +217,7 @@
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/S3n-17/leetcode/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 | [3174-clear-digits](https://github.com/S3n-17/leetcode/tree/main/3174-clear-digits/) | Easy |
 | [3223-minimum-length-of-string-after-operations](https://github.com/S3n-17/leetcode/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
+| [3248-snake-in-matrix](https://github.com/S3n-17/leetcode/tree/main/3248-snake-in-matrix/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/S3n-17/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3894-traffic-signal-color](https://github.com/S3n-17/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
@@ -396,6 +398,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/S3n-17/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3174-clear-digits](https://github.com/S3n-17/leetcode/tree/main/3174-clear-digits/) | Easy |
+| [3248-snake-in-matrix](https://github.com/S3n-17/leetcode/tree/main/3248-snake-in-matrix/) | Easy |
 | [3360-stone-removal-game](https://github.com/S3n-17/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3894-traffic-signal-color](https://github.com/S3n-17/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Ordered Set
