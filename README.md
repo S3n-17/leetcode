@@ -176,6 +176,7 @@
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/S3n-17/leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/S3n-17/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [2591-distribute-money-to-maximum-children](https://github.com/S3n-17/leetcode/tree/main/2591-distribute-money-to-maximum-children/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/S3n-17/leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -311,6 +312,7 @@
 | [1716-calculate-money-in-leetcode-bank](https://github.com/S3n-17/leetcode/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
 | [1925-count-square-sum-triples](https://github.com/S3n-17/leetcode/tree/main/1925-count-square-sum-triples/) | Easy |
 | [2169-count-operations-to-obtain-zero](https://github.com/S3n-17/leetcode/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
+| [2591-distribute-money-to-maximum-children](https://github.com/S3n-17/leetcode/tree/main/2591-distribute-money-to-maximum-children/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/S3n-17/leetcode/tree/main/2843-count-symmetric-integers/) | Easy |
 | [3270-find-the-key-of-the-numbers](https://github.com/S3n-17/leetcode/tree/main/3270-find-the-key-of-the-numbers/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
