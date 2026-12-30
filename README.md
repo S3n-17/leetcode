@@ -308,6 +308,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/S3n-17/leetcode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1447-simplified-fractions](https://github.com/S3n-17/leetcode/tree/main/1447-simplified-fractions/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/S3n-17/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/S3n-17/leetcode/tree/main/1716-calculate-money-in-leetcode-bank/) | Easy |
 | [1925-count-square-sum-triples](https://github.com/S3n-17/leetcode/tree/main/1925-count-square-sum-triples/) | Easy |
 | [2169-count-operations-to-obtain-zero](https://github.com/S3n-17/leetcode/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/S3n-17/leetcode/tree/main/2843-count-symmetric-integers/) | Easy |
