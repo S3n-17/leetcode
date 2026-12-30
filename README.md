@@ -86,6 +86,7 @@
 | [2545-sort-the-students-by-their-kth-score](https://github.com/S3n-17/leetcode/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2788-split-strings-by-separator](https://github.com/S3n-17/leetcode/tree/main/2788-split-strings-by-separator/) | Easy |
+| [2960-count-tested-devices-after-test-operations](https://github.com/S3n-17/leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/S3n-17/leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3248-snake-in-matrix](https://github.com/S3n-17/leetcode/tree/main/3248-snake-in-matrix/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -401,6 +402,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/S3n-17/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2810-faulty-keyboard](https://github.com/S3n-17/leetcode/tree/main/2810-faulty-keyboard/) | Easy |
+| [2960-count-tested-devices-after-test-operations](https://github.com/S3n-17/leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3174-clear-digits](https://github.com/S3n-17/leetcode/tree/main/3174-clear-digits/) | Easy |
 | [3248-snake-in-matrix](https://github.com/S3n-17/leetcode/tree/main/3248-snake-in-matrix/) | Easy |
 | [3360-stone-removal-game](https://github.com/S3n-17/leetcode/tree/main/3360-stone-removal-game/) | Easy |
@@ -430,6 +432,7 @@
 | [1419-minimum-number-of-frogs-croaking](https://github.com/S3n-17/leetcode/tree/main/1419-minimum-number-of-frogs-croaking/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/S3n-17/leetcode/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
+| [2960-count-tested-devices-after-test-operations](https://github.com/S3n-17/leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3223-minimum-length-of-string-after-operations](https://github.com/S3n-17/leetcode/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
