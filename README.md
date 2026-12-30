@@ -87,6 +87,7 @@
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2788-split-strings-by-separator](https://github.com/S3n-17/leetcode/tree/main/2788-split-strings-by-separator/) | Easy |
 | [2960-count-tested-devices-after-test-operations](https://github.com/S3n-17/leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
+| [3074-apple-redistribution-into-boxes](https://github.com/S3n-17/leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/S3n-17/leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/S3n-17/leetcode/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3248-snake-in-matrix](https://github.com/S3n-17/leetcode/tree/main/3248-snake-in-matrix/) | Easy |
@@ -175,6 +176,7 @@
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/S3n-17/leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/S3n-17/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [3074-apple-redistribution-into-boxes](https://github.com/S3n-17/leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## String
@@ -278,6 +280,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/S3n-17/leetcode/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [3074-apple-redistribution-into-boxes](https://github.com/S3n-17/leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/S3n-17/leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/S3n-17/leetcode/tree/main/3731-find-missing-elements/) | Easy |
