@@ -163,6 +163,7 @@
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/S3n-17/leetcode/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/S3n-17/leetcode/tree/main/3006-find-beautiful-indices-in-the-given-array-i/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/S3n-17/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/S3n-17/leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -230,6 +231,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/S3n-17/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3894-traffic-signal-color](https://github.com/S3n-17/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/S3n-17/leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/S3n-17/leetcode/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
@@ -286,6 +288,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/S3n-17/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/S3n-17/leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
