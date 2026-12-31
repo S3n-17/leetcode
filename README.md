@@ -247,6 +247,7 @@
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/S3n-17/leetcode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/S3n-17/leetcode/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/S3n-17/leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/S3n-17/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/S3n-17/leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0268-missing-number](https://github.com/S3n-17/leetcode/tree/main/0268-missing-number/) | Easy |
@@ -302,6 +303,7 @@
 | [0050-powx-n](https://github.com/S3n-17/leetcode/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/S3n-17/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/S3n-17/leetcode/tree/main/0067-add-binary/) | Medium |
+| [0069-sqrtx](https://github.com/S3n-17/leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0202-happy-number](https://github.com/S3n-17/leetcode/tree/main/0202-happy-number/) | Easy |
 | [0258-add-digits](https://github.com/S3n-17/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/S3n-17/leetcode/tree/main/0263-ugly-number/) | Easy |
@@ -700,4 +702,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/S3n-17/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/S3n-17/leetcode/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
