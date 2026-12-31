@@ -690,4 +690,8 @@
 | ------- | ------- |
 | [1925-count-square-sum-triples](https://github.com/S3n-17/leetcode/tree/main/1925-count-square-sum-triples/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/S3n-17/leetcode/tree/main/2843-count-symmetric-integers/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/S3n-17/leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
