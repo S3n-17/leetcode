@@ -95,6 +95,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/S3n-17/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3683-earliest-time-to-finish-one-task](https://github.com/S3n-17/leetcode/tree/main/3683-earliest-time-to-finish-one-task/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/S3n-17/leetcode/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3731-find-missing-elements](https://github.com/S3n-17/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3895-count-digit-appearances](https://github.com/S3n-17/leetcode/tree/main/3895-count-digit-appearances/) | Medium |
@@ -139,6 +140,7 @@
 | [3223-minimum-length-of-string-after-operations](https://github.com/S3n-17/leetcode/tree/main/3223-minimum-length-of-string-after-operations/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/S3n-17/leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/S3n-17/leetcode/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3731-find-missing-elements](https://github.com/S3n-17/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3945-digit-frequency-score](https://github.com/S3n-17/leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Two Pointers
@@ -185,6 +187,7 @@
 | [2591-distribute-money-to-maximum-children](https://github.com/S3n-17/leetcode/tree/main/2591-distribute-money-to-maximum-children/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/S3n-17/leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/S3n-17/leetcode/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -295,6 +298,7 @@
 | [3074-apple-redistribution-into-boxes](https://github.com/S3n-17/leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/S3n-17/leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/S3n-17/leetcode/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3731-find-missing-elements](https://github.com/S3n-17/leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/S3n-17/leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/S3n-17/leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
