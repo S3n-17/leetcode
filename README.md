@@ -72,6 +72,7 @@
 | [1672-richest-customer-wealth](https://github.com/S3n-17/leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/S3n-17/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/S3n-17/leetcode/tree/main/1773-count-items-matching-a-rule/) | Easy |
+| [1817-finding-the-users-active-minutes](https://github.com/S3n-17/leetcode/tree/main/1817-finding-the-users-active-minutes/) | Medium |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/S3n-17/leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [1929-concatenation-of-array](https://github.com/S3n-17/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/S3n-17/leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
@@ -133,6 +134,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/S3n-17/leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/S3n-17/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/S3n-17/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1817-finding-the-users-active-minutes](https://github.com/S3n-17/leetcode/tree/main/1817-finding-the-users-active-minutes/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/S3n-17/leetcode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
