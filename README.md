@@ -86,6 +86,7 @@
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/S3n-17/leetcode/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/S3n-17/leetcode/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [2733-neither-minimum-nor-maximum](https://github.com/S3n-17/leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2788-split-strings-by-separator](https://github.com/S3n-17/leetcode/tree/main/2788-split-strings-by-separator/) | Easy |
 | [2960-count-tested-devices-after-test-operations](https://github.com/S3n-17/leetcode/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/S3n-17/leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
@@ -296,6 +297,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/S3n-17/leetcode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/S3n-17/leetcode/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
+| [2733-neither-minimum-nor-maximum](https://github.com/S3n-17/leetcode/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/S3n-17/leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/S3n-17/leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/S3n-17/leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
