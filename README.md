@@ -188,6 +188,7 @@
 | [1323-maximum-69-number](https://github.com/S3n-17/leetcode/tree/main/1323-maximum-69-number/) | Easy |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/S3n-17/leetcode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/S3n-17/leetcode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/S3n-17/leetcode/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/S3n-17/leetcode/tree/main/2554-maximum-number-of-integers-to-choose-from-a-range-i/) | Medium |
 | [2591-distribute-money-to-maximum-children](https://github.com/S3n-17/leetcode/tree/main/2591-distribute-money-to-maximum-children/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/S3n-17/leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
@@ -234,6 +235,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/S3n-17/leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/S3n-17/leetcode/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/S3n-17/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/S3n-17/leetcode/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2315-count-asterisks](https://github.com/S3n-17/leetcode/tree/main/2315-count-asterisks/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/S3n-17/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2788-split-strings-by-separator](https://github.com/S3n-17/leetcode/tree/main/2788-split-strings-by-separator/) | Easy |
@@ -716,6 +718,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1925-count-square-sum-triples](https://github.com/S3n-17/leetcode/tree/main/1925-count-square-sum-triples/) | Easy |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/S3n-17/leetcode/tree/main/2259-remove-digit-from-number-to-maximize-result/) | Easy |
 | [2843-count-symmetric-integers](https://github.com/S3n-17/leetcode/tree/main/2843-count-symmetric-integers/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
