@@ -135,6 +135,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/S3n-17/leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/S3n-17/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/S3n-17/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/S3n-17/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1817-finding-the-users-active-minutes](https://github.com/S3n-17/leetcode/tree/main/1817-finding-the-users-active-minutes/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/S3n-17/leetcode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
@@ -225,6 +226,7 @@
 | [1598-crawler-log-folder](https://github.com/S3n-17/leetcode/tree/main/1598-crawler-log-folder/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/S3n-17/leetcode/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/S3n-17/leetcode/tree/main/1773-count-items-matching-a-rule/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/S3n-17/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/S3n-17/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/S3n-17/leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/S3n-17/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
